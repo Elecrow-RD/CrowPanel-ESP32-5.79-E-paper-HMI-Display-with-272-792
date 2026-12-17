@@ -6,7 +6,12 @@
 
 |      | Hardware | Software | Remark |
 | ---- | -------- | -------- | ------ |
-| 1    | V1.0     | V1.0     | latest |
+| 1    | V1.0     | V1.0     | old |
+| 2    | V1.2     | V1.0     | old |
+| 3    | V1.3     | V1.0     | latest |
+
+## New Version Update
+The new version (**V1.2/V1.3**) features updates to buttons and other elements, making it easier to use. The pin assignments remain the same, so you can continue using the code from the previous lessons.
 
 ### 3, product information
 
